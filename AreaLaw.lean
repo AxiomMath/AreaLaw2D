@@ -2,6 +2,7 @@ import AreaLaw.S01_AreaLaw
 import AreaLaw.S02_Preliminaries
 import AreaLaw.S03_InitialBox
 import AreaLaw.S03_InitialBox.BufferDiscount
+import AreaLaw.S03_InitialBox.BufferDiscount3D
 import AreaLaw.S03_InitialBox.Filters
 import AreaLaw.S03_InitialBox.Lemma32
 import AreaLaw.S03_InitialBox.MarginalTails
